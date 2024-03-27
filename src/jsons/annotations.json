@@ -1,0 +1,118 @@
+[
+    {
+        "text": "Desktop",
+        "textSize": 0.2,
+        "textPosition": {
+            "x": -0.9,
+            "y": 0.15,
+            "z": 0.45
+        },
+        "textRotation": { 
+            "x": 0,
+            "y": 1.427,
+            "z": 0
+        },
+        "boxPosition": {
+            "x": -1.1,
+            "y": 0.05,
+            "z": 0.05
+        },
+        "boxRotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "boxScale": {
+            "x": 0.4,
+            "y": 0.8,
+            "z": 0.9
+        }
+    },
+    {
+        "text": "Hobbys",
+        "textSize": 0.2,
+        "textPosition": { 
+            "x": -0.15,
+            "y": 0.4,
+            "z": -1
+        },
+        "textRotation": { 
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "boxPosition": {
+            "x": 0.15,
+            "y": -0.1,
+            "z": -1
+        },
+        "boxRotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "boxScale": {
+            "x": 0.6,
+            "y": 0.8,
+            "z": 0.2
+        }
+    },
+    {
+        "text": "Paint",
+        "textSize": 0.15,
+        "textPosition": { 
+            "x": -1,
+            "y": 0.3,
+            "z": -0.45
+        },
+        "textRotation": { 
+            "x": 0,
+            "y": 0.6,
+            "z": 0
+        },
+        "boxPosition": {
+            "x": -0.88,
+            "y": 0.2,
+            "z": -0.57
+        },
+        "boxRotation": {
+            "x": 0,
+            "y": 0.5,
+            "z": 0
+        },
+        "boxScale": {
+            "x": 0.25,
+            "y": 0.4,
+            "z": 0.1
+        }
+    },
+    {
+        "text": "Shark",
+        "textSize": 0.7,
+        "textPosition": { 
+            "x": -1.1,
+            "y": 0.5,
+            "z": -0.1
+        },
+        "textRotation": { 
+            "x": 0,
+            "y": 0.6,
+            "z": 0
+        },
+        "boxPosition": {
+            "x": -0.38,
+            "y": -0.3,
+            "z": -0.8
+        },
+        "boxRotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "boxScale": {
+            "x": 0.35,
+            "y": 0.3,
+            "z": 0.5
+        }
+    }
+]

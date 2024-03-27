@@ -1,0 +1,149 @@
+[
+    {
+        "section": "start",
+        "text": [
+            "[dizzyyy..........]",
+            "Hello there!!! My name is Miguel Angel, a guy that love learn and develop things. I appreciate that you are here, thank you for visiting.",
+            "You are going to explore my room ( not my real room, I wish it was -_- ) as much as you want, just click on the section you would like to go, and if you need anything Ill be right there in the left/bottom corner just click on me.",
+            "So without futher ado, play with it."
+        ],
+        "cameraPosition": {
+            "x": 3,
+            "y": 3,
+            "z": 3
+        },
+        "hudPosition": {
+            "x": 25,
+            "y": 75
+        }
+    },
+    {
+        "section": "home",
+        "text": [
+            "Hi, how can I help you?",
+            "Tell me more about this portfolio",
+            "I would like to contact you"
+        ],
+        "orbitControls": {
+            "target": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "maxPolarAngle": 1.5707,
+            "minAzimuthAngle": -0.3141,
+            "maxAzimuthAngle": 1.5707,
+            "minDistance": 1,
+            "maxDistance": 4 
+        },
+        "cameraPosition": {
+            "x": 3,
+            "y": 3,
+            "z": 3
+        },
+        "hudPosition": {
+            "x": 5,
+            "y": 75
+        }
+    },
+    {
+        "section": "fullView",
+        "text": [""],
+        "orbitControls": {
+            "target": {
+                "x": 0,
+                "y": 0.5,
+                "z": 0
+            },
+            "maxPolarAngle": 1.5707,
+            "minAzimuthAngle": -0.3141,
+            "maxAzimuthAngle": 1.5707,
+            "minDistance": 1,
+            "maxDistance": 4 
+        },
+        "cameraPosition": {
+            "x": 0,
+            "y": 0.5,
+            "z": 0
+        },
+        "hudPosition": {
+            "x": 10,
+            "y": 75
+        }
+    },
+    {
+        "section": "projects",
+        "text": ["These are my projects at the moment."],
+        "orbitControls": {
+            "target": {
+                "x": -1,
+                "y": 0.2,
+                "z": 0.18
+            },
+            "maxPolarAngle": 1.5707,
+            "minAzimuthAngle": -0.3141,
+            "maxAzimuthAngle": 3.141,
+            "minDistance": 0,
+            "maxDistance": 1
+        },
+        "cameraPosition": {
+            "x": -0.9,
+            "y": 0.4,
+            "z": 0.2
+        },
+        "hudPosition": {
+            "x": 5,
+            "y": 75
+        }
+    },
+    {
+        "section": "hobbys",
+        "text": ["These are my hobbys."],
+        "orbitControls": {
+            "target": {
+                "x": 0.1,
+                "y": -0.15,
+                "z": -1
+            },
+            "maxPolarAngle": 1.5707,
+            "minAzimuthAngle": -0.3141,
+            "maxAzimuthAngle": 1,
+            "minDistance": 0,
+            "maxDistance": 2 
+        },
+        "cameraPosition": {
+            "x": 0.1,
+            "y": -0.1,
+            "z": -1
+        },
+        "hudPosition": {
+            "x": 10,
+            "y": 15
+        }
+    },
+    {
+        "section": "contact",
+        "text": ["Did you finish to text me?"],
+        "orbitControls": {
+            "target": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "maxPolarAngle": 1.5707,
+            "minAzimuthAngle": -0.3141,
+            "maxAzimuthAngle": 1.5707,
+            "minDistance": 1,
+            "maxDistance": 4
+        },
+        "cameraPosition": {
+            "x": 3,
+            "y": 3,
+            "z": 3
+        },
+        "hudPosition": {
+            "x": 5,
+            "y": 75
+        }
+    }
+]

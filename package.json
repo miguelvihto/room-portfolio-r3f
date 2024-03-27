@@ -1,0 +1,53 @@
+{
+  "name": "webgpu-portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@react-spring/three": "^9.7.3",
+    "@react-three/drei": "9.86.3",
+    "@react-three/fiber": "8.14.4",
+    "@types/node": "20.6.0",
+    "@types/react": "18.2.21",
+    "@types/react-dom": "18.2.7",
+    "autoprefixer": "10.4.15",
+    "eslint-config-next": "13.4.19",
+    "framer-motion": "^10.16.4",
+    "motion": "^10.16.4",
+    "next": "13.5.4",
+    "postcss": "8.4.29",
+    "r3f-perf": "7.1.2",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "resend": "^2.0.0",
+    "tailwindcss": "3.3.3",
+    "three": "0.156.1",
+    "three-stdlib": "^2.26.13",
+    "tunnel-rat": "0.1.2"
+  },
+  "devDependencies": {
+    "@next/eslint-plugin-next": "^13.5.4",
+    "@react-three/eslint-plugin": "^0.1.1",
+    "@types/three": "0.156.0",
+    "@typescript-eslint/eslint-plugin": "6.4.0",
+    "eslint": "8.49.0",
+    "eslint-config-mdcs": "5.0.0",
+    "eslint-config-prettier": "^9.0.0",
+    "eslint-config-standard-with-typescript": "39.0.0",
+    "eslint-plugin-import": "2.25.2",
+    "eslint-plugin-n": "15.0.0 || 16.0.0 ",
+    "eslint-plugin-prettier": "^5.0.0",
+    "eslint-plugin-promise": "6.0.0",
+    "eslint-plugin-react": "7.33.2",
+    "prettier": "^3.0.3",
+    "typescript": "5.2.2"
+  },
+  "eslintConfig": {
+    "extends": "mdcs"
+  }
+}
